@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuoteGPT - AI-Powered Quote Chatbot</title>
+    <meta name="description" content="An offline AI-powered quote chatbot to find the perfect quote for any feeling.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>QuoteGPT</h2>
+                <button id="close-sidebar-btn" class="icon-btn mobile-only" aria-label="Close sidebar">✕</button>
+            </div>
+            
+            <div class="sidebar-content">
+                <section class="quick-picks">
+                    <h3>Categories</h3>
+                    <div class="chips-container" id="category-chips">
+                        <!-- Chips generated dynamically -->
+                    </div>
+                </section>
+
+                <section class="favorites-section">
+                    <h3>Favorites</h3>
+                    <div class="search-box">
+                        <input type="text" id="fav-search" placeholder="Search favorites...">
+                    </div>
+                    <ul class="favorites-list" id="favorites-list">
+                        <!-- Favorites injected here -->
+                    </ul>
+                </section>
+            </div>
+
+            <div class="sidebar-footer">
+                <button id="clear-chat-btn" class="action-btn">Clear Chat</button>
+                <button id="theme-toggle" class="action-btn">
+                    <span id="theme-icon">🌙</span> Dark Mode
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="main-chat">
+            <header class="chat-header">
+                <button id="open-sidebar-btn" class="icon-btn mobile-only" aria-label="Open sidebar">☰</button>
+                <h1>QuoteGPT</h1>
+            </header>
+
+            <div class="chat-container" id="chat-container">
+                <!-- Messages injected here -->
+            </div>
+
+            <div class="chat-input-wrapper">
+                <form id="chat-form" class="chat-form">
+                    <input type="text" id="chat-input" placeholder="Tell me how you're feeling..." autocomplete="off">
+                    <button type="submit" id="send-btn" aria-label="Send message">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script loading -->
+    <script src="script.js"></script>
+</body>
+</html>
